@@ -25,3 +25,5 @@ eureka:
 
   instance:
     prefer-ip-address: true
+product:
+  discount-percentage: 10
